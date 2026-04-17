@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-layout {
+  min-height: 100vh;
+}
+
+.header-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  background-color: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(8px);
+}
+
+.logo-text {
+  font-size: 18px;
+}
+
+.api-input {
+  width: 320px;
+}
+
+.app-content {
+  display: grid;
+  grid-template-columns: minmax(300px, 1fr) minmax(420px, 1.4fr);
+  gap: 16px;
+  padding: 16px 20px;
+}
+
+.left-panel,
+.right-panel {
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.input-panel,
+.full-width {
+  width: 100%;
+}
+
+.panel-header {
+  margin-bottom: 8px;
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.compare-card {
+  min-height: 320px;
+}
+
+.pre-wrap {
+  white-space: pre-wrap;
+}
+
+.diff-delete {
+  background-color: rgba(245, 34, 45, 0.16);
+  color: #cf1322;
+  text-decoration: line-through;
+}
+
+.diff-insert {
+  background-color: rgba(82, 196, 26, 0.18);
+  color: #237804;
+}
+
+.report-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.report-card {
+  border-radius: 10px;
+}
+
+.choose-wrap {
+  margin: 10px 0;
+}
+
+@media (max-width: 1100px) {
+  .app-content {
+    grid-template-columns: 1fr;
+  }
+
+  .compare-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .api-input {
+    width: 220px;
+  }
+}
